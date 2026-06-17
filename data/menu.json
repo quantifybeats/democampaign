@@ -1,0 +1,112 @@
+[
+  {
+    "id": "app-1",
+    "name": "Tandoori Paneer Tikka",
+    "category": "Appetizers",
+    "price": 240,
+    "description": "Fresh cottage cheese chunks marinated in a special spice blend, grilled to perfection in a clay tandoor.",
+    "spicyLevel": 2,
+    "isVeg": true,
+    "image": "/images/paneer_tikka.webp"
+  },
+  {
+    "id": "app-2",
+    "name": "Crispy Chilli Corn",
+    "category": "Appetizers",
+    "price": 180,
+    "description": "Golden fried sweet corn tossed with green chillies, onions, spring greens, and aromatic spices.",
+    "spicyLevel": 1,
+    "isVeg": true,
+    "image": "/images/paneer_tikka.webp"
+  },
+  {
+    "id": "app-3",
+    "name": "Late-Night Chicken Kebab",
+    "category": "Appetizers",
+    "price": 285,
+    "description": "Succulent, smoky minced chicken skewers seasoned with cilantro, green chillies, and roasted garlic.",
+    "spicyLevel": 3,
+    "isVeg": false,
+    "image": "/images/hyderabadi_biryani.webp"
+  },
+  {
+    "id": "main-1",
+    "name": "Hyderabadi Chicken Biryani",
+    "category": "Mains",
+    "price": 320,
+    "description": "Authentic Hyderabadi-style slow-cooked chicken biryani, layered with fragrant basmati rice, saffron, and fried onions.",
+    "spicyLevel": 3,
+    "isVeg": false,
+    "image": "/images/hyderabadi_biryani.webp"
+  },
+  {
+    "id": "main-2",
+    "name": "Paneer Butter Masala Combo",
+    "category": "Mains",
+    "price": 290,
+    "description": "Rich, creamy butter masala paneer served with two freshly baked tandoori butter naans.",
+    "spicyLevel": 2,
+    "isVeg": true,
+    "image": "/images/paneer_tikka.webp"
+  },
+  {
+    "id": "main-3",
+    "name": "Toss 'N Turn Special Burger",
+    "category": "Mains",
+    "price": 220,
+    "description": "Double crispy fried chicken patty topped with melted cheese, house garlic-herb spread, and pickles.",
+    "spicyLevel": 2,
+    "isVeg": false,
+    "image": "/images/paneer_tikka.webp"
+  },
+  {
+    "id": "main-4",
+    "name": "Midnight Paneer Wrap",
+    "category": "Mains",
+    "price": 190,
+    "description": "Grilled soft paneer wrapped in flatbread with crunchy onions, capsicum, mint chutney, and chipotle dressing.",
+    "spicyLevel": 2,
+    "isVeg": true,
+    "image": "/images/paneer_tikka.webp"
+  },
+  {
+    "id": "dessert-1",
+    "name": "Double Ka Meetha",
+    "category": "Desserts",
+    "price": 150,
+    "description": "Traditional Hyderabadi bread pudding soaked in saffron-infused milk, flavored with cardamom, and loaded with roasted dry fruits.",
+    "spicyLevel": 0,
+    "isVeg": true,
+    "image": "/images/double_ka_meetha.webp"
+  },
+  {
+    "id": "dessert-2",
+    "name": "Sizzling Chocolate Brownie",
+    "category": "Desserts",
+    "price": 180,
+    "description": "Rich fudge brownie served hot on a sizzling plate with a scoop of vanilla bean ice cream and hot chocolate sauce.",
+    "spicyLevel": 0,
+    "isVeg": true,
+    "image": "/images/double_ka_meetha.webp"
+  },
+  {
+    "id": "bev-1",
+    "name": "Midnight Mint Cooler",
+    "category": "Beverages",
+    "price": 110,
+    "description": "Refreshing sparkling cooler blended with fresh mint leaves, lime juice, sugar, and a hint of black salt.",
+    "spicyLevel": 0,
+    "isVeg": true,
+    "image": "/images/late_night_mocktail.webp"
+  },
+  {
+    "id": "bev-2",
+    "name": "Special Irani Chai",
+    "category": "Beverages",
+    "price": 50,
+    "description": "Slow-brewed, thick, and creamy Irani chai. The ultimate late-night comfort drink of Hyderabad.",
+    "spicyLevel": 0,
+    "isVeg": true,
+    "image": "/images/late_night_mocktail.webp"
+  }
+]
